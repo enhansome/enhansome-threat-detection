@@ -1,6 +1,6 @@
 # Awesome Threat Detection and Hunting with stars
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 546,009 | 🐛 102 | 📅 2026-09-02
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 546,662 | 🐛 102 | 📅 2026-09-02
 
 > A curated list of awesome threat detection and hunting resources
 
@@ -39,23 +39,23 @@
 
 ## Tools
 
-* [YARA](https://github.com/virustotal/yara) ⭐ 10,080 | 🐛 167 | 🌐 C | 📅 2026-11-24 - The pattern matching swiss knife
+* [YARA](https://github.com/virustotal/yara) ⭐ 10,083 | 🐛 168 | 🌐 C | 📅 2026-11-24 - The pattern matching swiss knife
 * [Dispatch](https://github.com/Netflix/dispatch) ⚠️ Archived - An open-source crisis management orchestration framework
-* [Capa](https://github.com/fireeye/capa) ⭐ 6,377 | 🐛 332 | 🌐 Python | 📅 2026-12-01 - An open-source tool to identify capabilities in executable files.
-* [DetectionLab](https://github.com/clong/DetectionLab/) ⭐ 5,081 | 🐛 42 | 🌐 HTML | 📅 2024-07-06 - Vagrant & Packer scripts to build a lab environment complete with security tooling and logging best practices.
-* [Intel Owl](https://github.com/intelowlproject/IntelOwl) ⭐ 4,843 | 🐛 104 | 🌐 Python | 📅 2026-12-01 - An Open Source Intelligence, or OSINT solution to get threat intelligence data about a specific file, an IP or a domain from a single API at scale.
+* [Capa](https://github.com/fireeye/capa) ⭐ 6,381 | 🐛 332 | 🌐 Python | 📅 2026-12-02 - An open-source tool to identify capabilities in executable files.
+* [DetectionLab](https://github.com/clong/DetectionLab/) ⭐ 5,083 | 🐛 42 | 🌐 HTML | 📅 2024-07-06 - Vagrant & Packer scripts to build a lab environment complete with security tooling and logging best practices.
+* [Intel Owl](https://github.com/intelowlproject/IntelOwl) ⭐ 4,846 | 🐛 106 | 🌐 Python | 📅 2026-12-02 - An Open Source Intelligence, or OSINT solution to get threat intelligence data about a specific file, an IP or a domain from a single API at scale.
 * [ProcMon for Linux](https://github.com/Sysinternals/ProcMon-for-Linux) ⭐ 4,778 | 🐛 33 | 🌐 C | 📅 2026-11-09
 * [HELK](https://github.com/Cyb3rWard0g/HELK) ⭐ 3,936 | 🐛 60 | 🌐 Jupyter Notebook | 📅 2024-06-01 - A Hunting ELK (Elasticsearch, Logstash, Kibana) with advanced analytic capabilities.
 * [Security Onion](https://github.com/Security-Onion-Solutions/security-onion) ⚠️ Archived - An open-source Linux distribution for threat hunting, security monitoring, and log management. It includes ELK, Snort, Suricata, Zeek, Wazuh, Sguil, and many other security tools
-* [MITRE ATT\&CK Navigator](https://mitre.github.io/attack-navigator/enterprise/) ([source code](https://github.com/mitre-attack/attack-navigator) ⭐ 2,521 | 🐛 80 | 🌐 TypeScript | 📅 2026-12-01) - The ATT\&CK Navigator is designed to provide basic navigation and annotation of ATT\&CK matrices, something that people are already doing today in tools like Excel.
-* [hollows\_hunter](https://github.com/hasherezade/hollows_hunter) ⭐ 2,449 | 🐛 2 | 🌐 C | 📅 2026-11-08 - Scans all running processes, recognizes and dumps a variety of potentially malicious implants (replaced/implanted PEs, shellcodes, hooks, in-memory patches).
-* [DeepBlueCLI](https://github.com/sans-blue-team/DeepBlueCLI) ⭐ 2,447 | 🐛 14 | 🌐 PowerShell | 📅 2023-10-14 - A PowerShell Module for Hunt Teaming via Windows Event Logs
-* [Brim](https://github.com/brimsec/brim) ⭐ 1,985 | 🐛 296 | 🌐 TypeScript | 📅 2026-08-22 - A desktop application to efficiently search large packet captures and Zeek logs
-* [Splunk Security Content](https://github.com/splunk/security_content) ⭐ 1,745 | 🐛 34 | 🌐 Python | 📅 2026-12-01 Splunk-curated detection content that can easily be used accross many SIEMs (see Uncoder Rule Converter.)
+* [MITRE ATT\&CK Navigator](https://mitre.github.io/attack-navigator/enterprise/) ([source code](https://github.com/mitre-attack/attack-navigator) ⭐ 2,522 | 🐛 80 | 🌐 TypeScript | 📅 2026-12-02) - The ATT\&CK Navigator is designed to provide basic navigation and annotation of ATT\&CK matrices, something that people are already doing today in tools like Excel.
+* [hollows\_hunter](https://github.com/hasherezade/hollows_hunter) ⭐ 2,450 | 🐛 2 | 🌐 C | 📅 2026-11-08 - Scans all running processes, recognizes and dumps a variety of potentially malicious implants (replaced/implanted PEs, shellcodes, hooks, in-memory patches).
+* [DeepBlueCLI](https://github.com/sans-blue-team/DeepBlueCLI) ⭐ 2,448 | 🐛 14 | 🌐 PowerShell | 📅 2023-10-14 - A PowerShell Module for Hunt Teaming via Windows Event Logs
+* [Brim](https://github.com/brimsec/brim) ⭐ 1,986 | 🐛 296 | 🌐 TypeScript | 📅 2026-08-22 - A desktop application to efficiently search large packet captures and Zeek logs
+* [Splunk Security Content](https://github.com/splunk/security_content) ⭐ 1,745 | 🐛 40 | 🌐 Python | 📅 2026-12-02 Splunk-curated detection content that can easily be used accross many SIEMs (see Uncoder Rule Converter.)
 * [BinaryAlert](https://github.com/airbnb/binaryalert) ⭐ 1,454 | 🐛 43 | 🌐 Python | 📅 2023-12-12 - Serverless, real-time & retroactive malware detection
 * [RedHunt-OS](https://github.com/redhuntlabs/RedHunt-OS) ⭐ 1,324 | 🐛 7 | 📅 2025-01-22 - A Virtual Machine for Adversary Emulation and Threat Hunting. RedHunt aims to be a one stop shop for all your threat emulation and threat hunting needs by integrating attacker's arsenal as well as defender's toolkit to actively identify the threats in your environment.
 * [ThreatHunting](https://github.com/olafhartong/ThreatHunting) ⭐ 1,191 | 🐛 23 | 📅 2023-07-26 - A Splunk app mapped to MITRE ATT\&CK to guide your threat hunts
-* [VAST](https://github.com/tenzir/vast) ⭐ 772 | 🐛 0 | 🌐 C++ | 📅 2026-12-01 - A network telemetry engine for data-driven security investigations.
+* [VAST](https://github.com/tenzir/vast) ⭐ 772 | 🐛 0 | 🌐 C++ | 📅 2026-12-02 - A network telemetry engine for data-driven security investigations.
 * [Revoke-Obfuscation](https://github.com/danielbohannon/Revoke-Obfuscation) ⭐ 756 | 🐛 16 | 🌐 PowerShell | 📅 2023-12-01 - PowerShell Obfuscation Detection Framework.
 * [CimSweep](https://github.com/PowerShellMafia/CimSweep) ⭐ 657 | 🐛 2 | 🌐 PowerShell | 📅 2019-08-19 - A suite of CIM/WMI-based tools that enable the ability to perform incident response and hunting operations remotely across all versions of Windows
 * [BZAR](https://github.com/mitre-attack/bzar) ⭐ 626 | 🐛 8 | 🌐 Zeek | 📅 2024-06-26 (Bro/Zeek ATT\&CK-based Analytics and Reporting) - A set of Zeek scripts to detect ATT\&CK techniques
@@ -86,18 +86,18 @@
 
 * [ElastAlert](https://github.com/Yelp/elastalert) ⭐ 7,976 | 🐛 1,399 | 🌐 Python | 📅 2024-08-07 - A framework for alerting on anomalies, spikes, or other patterns of interest from data in Elasticsearch
 * [StreamAlert](https://github.com/airbnb/streamalert) ⭐ 2,890 | 🐛 89 | 🌐 Python | 📅 2023-10-23 - A serverless, realtime data analysis framework which empowers you to ingest, analyze, and alert on data from any environment, using datasources and alerting logic you define
-* [Shuffle](https://github.com/Shuffle/Shuffle) ⭐ 2,499 | 🐛 500 | 🌐 JavaScript | 📅 2026-11-30: A general purpose security automation platform.
+* [Shuffle](https://github.com/Shuffle/Shuffle) ⭐ 2,500 | 🐛 500 | 🌐 JavaScript | 📅 2026-11-30: A general purpose security automation platform.
 * [Matano](https://github.com/matanolabs/matano) ⭐ 1,708 | 🐛 55 | 🌐 Rust | 📅 2025-01-08: An open source security lake platform (SIEM alternative) for threat hunting, detection and response on AWS. Matano lets you write advanced detections as code (using python) to correlate and alert on threats in realtime.
-* [Substation](https://github.com/brexhq/substation) ⭐ 410 | 🐛 8 | 🌐 Go | 📅 2026-11-09 - A cloud native data pipeline and transformation toolkit for security teams.
+* [Substation](https://github.com/brexhq/substation) ⭐ 411 | 🐛 8 | 🌐 Go | 📅 2026-11-09 - A cloud native data pipeline and transformation toolkit for security teams.
 * [Sublime](https://github.com/sublime-security/sublime-platform) ⭐ 279 | 🐛 12 | 🌐 Shell | 📅 2026-11-18: An open platform for detection, response, and threat hunting in email environments. Sublime lets you write advanced detections as code to alert and remediate threats like phishing in real-time.
 
 ### Endpoint Monitoring
 
-* [osquery](https://osquery.io) ([github](https://github.com/osquery/osquery) ⭐ 23,818 | 🐛 497 | 🌐 C++ | 📅 2026-12-01) - SQL powered operating system instrumentation, monitoring, and analytics
-* [WAZUH](https://github.com/wazuh/wazuh) ⭐ 18,016 | 🐛 2,744 | 🌐 C++ | 📅 2026-12-01 - An open-source security platform
+* [osquery](https://osquery.io) ([github](https://github.com/osquery/osquery) ⭐ 23,821 | 🐛 474 | 🌐 C++ | 📅 2026-12-03) - SQL powered operating system instrumentation, monitoring, and analytics
+* [WAZUH](https://github.com/wazuh/wazuh) ⭐ 18,033 | 🐛 2,752 | 🌐 C++ | 📅 2026-12-03 - An open-source security platform
 * [Sysdig](https://github.com/draios/sysdig) ⭐ 8,325 | 🐛 115 | 🌐 C++ | 📅 2026-04-13 - A tool for deep Linux system visibility, with native support for containers. Think about sysdig as strace + tcpdump + htop + iftop + lsof + ...awesome sauce
-* [OSSEC](https://github.com/ossec/ossec-hids) ⭐ 5,076 | 🐛 39 | 🌐 C | 📅 2026-12-01 - An open-source Host-based Intrusion Detection System (HIDS)
-* [Velociraptor](https://github.com/Velocidex/velociraptor) ⭐ 4,535 | 🐛 72 | 🌐 Go | 📅 2026-12-01 - Endpoint visibility and collection tool
+* [OSSEC](https://github.com/ossec/ossec-hids) ⭐ 5,076 | 🐛 40 | 🌐 C | 📅 2026-12-02 - An open-source Host-based Intrusion Detection System (HIDS)
+* [Velociraptor](https://github.com/Velocidex/velociraptor) ⭐ 4,537 | 🐛 70 | 🌐 Go | 📅 2026-12-02 - Endpoint visibility and collection tool
 * [Sysmon for Linux](https://github.com/Sysinternals/SysmonForLinux) ⭐ 2,197 | 🐛 46 | 🌐 C | 📅 2026-11-16
 * [go-audit](https://github.com/slackhq/go-audit) ⭐ 1,669 | 🐛 29 | 🌐 Go | 📅 2026-11-19 - An alternative to the Linux auditd daemon
 * [Kolide Fleet](https://github.com/kolide/fleet) ⚠️ Archived - A flexible control server for osquery fleets
@@ -108,16 +108,16 @@
 
 * [sysmon-config](https://github.com/SwiftOnSecurity/sysmon-config) ⭐ 5,747 | 🐛 81 | 📅 2024-07-03 - Sysmon configuration file template with default high-quality event tracing.
 * [sysmon-modular](https://github.com/olafhartong/sysmon-modular) ⭐ 3,207 | 🐛 25 | 🌐 Go | 📅 2026-10-14 - A repository of sysmon configuration modules. It also includes a [mapping](https://github.com/olafhartong/sysmon-modular/blob/master/attack_matrix/README.md) ⭐ 3,207 | 🐛 25 | 🌐 Go | 📅 2026-10-14 of Sysmon configurations to MITRE ATT\&CK techniques.
-* [auditd configuration](https://github.com/Neo23x0/auditd) ⭐ 1,968 | 🐛 19 | 🌐 Shell | 📅 2026-05-04
+* [auditd configuration](https://github.com/Neo23x0/auditd) ⭐ 1,969 | 🐛 19 | 🌐 Shell | 📅 2026-05-04
 * [sysmon-DFIR](https://github.com/MHaggis/sysmon-dfir) ⭐ 949 | 🐛 0 | 📅 2023-12-12 - Sources, configuration and how to detect evil things utilizing Microsoft Sysmon.
 * [osquery-configuration](https://github.com/palantir/osquery-configuration) ⭐ 910 | 🐛 8 | 📅 2026-10-02 - A repository for using osquery for incident detection and response.
 
 ### Network Monitoring
 
-* [ntopng](https://github.com/ntop/ntopng) ⭐ 8,378 | 🐛 371 | 🌐 Lua | 📅 2026-12-01 - A web-based network traffic monitoring tool
-* [Zeek](https://github.com/zeek/zeek) ⭐ 8,307 | 🐛 258 | 🌐 C++ | 📅 2026-12-01 (formerly Bro) - A network security monitoring tool
-* [Arkime](https://github.com/arkime/arkime) ⭐ 7,603 | 🐛 43 | 🌐 C | 📅 2026-12-01) - A large scale and open source full packet capture and search tool
-* [Snort](https://snort.org) ([github](https://github.com/snort3/snort3) ⭐ 3,491 | 🐛 82 | 🌐 C++ | 📅 2026-11-05) - A network intrusion detection tool
+* [ntopng](https://github.com/ntop/ntopng) ⭐ 8,382 | 🐛 372 | 🌐 Lua | 📅 2026-12-02 - A web-based network traffic monitoring tool
+* [Zeek](https://github.com/zeek/zeek) ⭐ 8,312 | 🐛 261 | 🌐 C++ | 📅 2026-12-03 (formerly Bro) - A network security monitoring tool
+* [Arkime](https://github.com/arkime/arkime) ⭐ 7,606 | 🐛 46 | 🌐 C | 📅 2026-12-03) - A large scale and open source full packet capture and search tool
+* [Snort](https://snort.org) ([github](https://github.com/snort3/snort3) ⭐ 3,494 | 🐛 83 | 🌐 C++ | 📅 2026-11-05) - A network intrusion detection tool
 * [Netcap](https://github.com/dreadl0ck/netcap) ⭐ 1,817 | 🐛 11 | 🌐 Go | 📅 2026-12-01 - A framework for secure and scalable network traffic analysis
 * [Stenographer](https://github.com/google/stenographer) ⚠️ Archived - A full-packet-capture tool
 * [Joy](https://github.com/cisco/joy) ⚠️ Archived - A package for capturing and analyzing network flow data and intraflow data, for network research, forensics, and security monitoring
@@ -127,7 +127,7 @@
 
 * [JA3](https://github.com/salesforce/ja3) ⚠️ Archived - A method for profiling SSL/TLS Clients and Servers
 * [JARM](https://github.com/salesforce/jarm) ⭐ 1,334 | 🐛 16 | 🌐 Python | 📅 2026-08-13 - An active Transport Layer Security (TLS) server fingerprinting tool.
-* [Recog](https://github.com/rapid7/recog) ⭐ 804 | 🐛 32 | 🌐 Ruby | 📅 2026-11-12 - A framework for identifying products, services, operating systems, and hardware by matching fingerprints against data returned from various network probes
+* [Recog](https://github.com/rapid7/recog) ⭐ 805 | 🐛 33 | 🌐 Ruby | 📅 2026-12-02 - A framework for identifying products, services, operating systems, and hardware by matching fingerprints against data returned from various network probes
 * [FATT](https://github.com/0x4D31/fatt) ⭐ 688 | 🐛 7 | 🌐 Python | 📅 2023-10-28 - A pyshark based script for extracting network metadata and fingerprints from pcap files and live network traffic
 * [HASSH](https://github.com/salesforce/hassh) ⚠️ Archived - Profiling Method for SSH Clients and Servers
 * [Mercury](https://github.com/cisco/mercury) ⭐ 524 | 🐛 16 | 🌐 C++ | 📅 2026-10-09 - Network fingerprinting and packet metadata capture
@@ -142,27 +142,27 @@
 
 ## Detection Rules
 
-* [Sigma](https://github.com/SigmaHQ/sigma) ⭐ 11,622 | 🐛 416 | 🌐 Python | 📅 2026-12-01 - Generic Signature Format for SIEM Systems
+* [Sigma](https://github.com/SigmaHQ/sigma) ⭐ 11,628 | 🐛 410 | 🌐 Python | 📅 2026-12-02 - Generic Signature Format for SIEM Systems
 * [ThreatHunter-Playbook](https://github.com/OTRF/ThreatHunter-Playbook) ⭐ 4,736 | 🐛 6 | 🌐 Python | 📅 2026-01-12 - A community-driven, open-source project to share detection logic, adversary tradecraft and resources to make detection development more efficient.
 * [Awesome YARA Rules](https://github.com/InQuest/awesome-yara#rules) ⭐ 4,329 | 🐛 6 | 📅 2026-06-15
-* [Elastic Detection Rules](https://github.com/elastic/detection-rules) ⭐ 3,021 | 🐛 280 | 🌐 Python | 📅 2026-12-01
+* [Elastic Detection Rules](https://github.com/elastic/detection-rules) ⭐ 3,023 | 🐛 275 | 🌐 Python | 📅 2026-12-03
 * [Chronicle Detection Rules](https://github.com/chronicle/detection-rules) ⭐ 531 | 🐛 14 | 🌐 Python | 📅 2026-11-19 - Collection of YARA-L 2.0 sample rules for the Chronicle Detection API.
-* [Sublime Detection Rules](https://github.com/sublime-security/sublime-rules) ⭐ 384 | 🐛 66 | 🌐 YAML | 📅 2026-12-01 - Email attack detection, response, and hunting rules.
+* [Sublime Detection Rules](https://github.com/sublime-security/sublime-rules) ⭐ 385 | 🐛 73 | 🌐 YAML | 📅 2026-12-03 - Email attack detection, response, and hunting rules.
 * [GCP Security Analytics](https://github.com/GoogleCloudPlatform/security-analytics) ⚠️ Archived - Community Security Analytics provides a set of community-driven audit & threat queries for Google Cloud.
 * [Splunk Detections](https://research.splunk.com/detections/) and [Analytic stories](https://research.splunk.com/stories/)
 * [MITRE CAR](https://car.mitre.org/) - The Cyber Analytics Repository is a knowledge base of analytics developed by MITRE based on the Adversary Tactics, Techniques, and Common Knowledge (ATT\&CK™) adversary model.
 
 ## Dataset
 
-* [theZoo](https://github.com/ytisf/theZoo) ⭐ 13,620 | 🐛 89 | 🌐 Python | 📅 2026-09-14 - A repository of LIVE malwares
-* [EVTX-ATTACK-SAMPLES](https://github.com/sbousseaden/EVTX-ATTACK-SAMPLES) ⭐ 2,658 | 🐛 5 | 🌐 HTML | 📅 2023-01-24 - A repo of Windows event samples (EVTX) associated with ATT\&CK techniques ([EVTX-ATT\&CK Sheet](https://docs.google.com/spreadsheets/d/12V5T9j6Fi3JSmMpAsMwovnWqRFKzzI9l2iXS5dEsnrs/edit#gid=164587082)).
+* [theZoo](https://github.com/ytisf/theZoo) ⭐ 13,624 | 🐛 89 | 🌐 Python | 📅 2026-09-14 - A repository of LIVE malwares
+* [EVTX-ATTACK-SAMPLES](https://github.com/sbousseaden/EVTX-ATTACK-SAMPLES) ⭐ 2,661 | 🐛 5 | 🌐 HTML | 📅 2023-01-24 - A repo of Windows event samples (EVTX) associated with ATT\&CK techniques ([EVTX-ATT\&CK Sheet](https://docs.google.com/spreadsheets/d/12V5T9j6Fi3JSmMpAsMwovnWqRFKzzI9l2iXS5dEsnrs/edit#gid=164587082)).
 * [Mordor](https://github.com/Cyb3rWard0g/mordor) ⭐ 1,861 | 🐛 14 | 🌐 PowerShell | 📅 2024-03-20 - Pre-recorded security events generated by simulated adversarial techniques in the form of JavaScript Object Notation (JSON) files. The data is categorized by platforms, adversary groups, tactics and techniques defined by the Mitre ATT\&CK Framework.
 * [EMBER](https://github.com/endgameinc/ember) ⚠️ Archived ([paper](https://arxiv.org/abs/1804.04637)) - The EMBER dataset is a collection of features from PE files that serve as a benchmark dataset for researchers
-* [attack\_data](https://github.com/splunk/attack_data) ⭐ 852 | 🐛 16 | 🌐 Python | 📅 2026-12-01 - A repository of curated datasets from various attacks.
+* [attack\_data](https://github.com/splunk/attack_data) ⭐ 853 | 🐛 21 | 🌐 Python | 📅 2026-12-01 - A repository of curated datasets from various attacks.
 * [Boss of the SOC (BOTS) Dataset Version 3](https://github.com/splunk/botsv3) ⭐ 531 | 🐛 0 | 📅 2020-06-18
 * [Boss of the SOC (BOTS) Dataset Version 1](https://github.com/splunk/botsv1) ⭐ 504 | 🐛 1 | 📅 2024-08-08
 * [Boss of the SOC (BOTS) Dataset Version 2](https://github.com/splunk/botsv2) ⭐ 447 | 🐛 4 | 📅 2022-11-01
-* [PCAP-ATTACK](https://github.com/sbousseaden/PCAP-ATTACK) ⭐ 378 | 🐛 2 | 📅 2021-04-29 - A repo of PCAP samples for different ATT\&CK techniques.
+* [PCAP-ATTACK](https://github.com/sbousseaden/PCAP-ATTACK) ⭐ 379 | 🐛 2 | 📅 2021-04-29 - A repo of PCAP samples for different ATT\&CK techniques.
 * [SecRepo.com](https://www.secrepo.com)([github repo](https://github.com/sooshie/secrepo) ⭐ 136 | 🐛 0 | 🌐 HTML | 📅 2026-06-06) - Samples of security related data.
 * [CIC Datasets](https://www.unb.ca/cic/datasets/index.html) - Canadian Institute for Cybersecurity datasets
 * [Netresec's PCAP repo list](https://www.netresec.com/?page=PcapFiles) - A list of public packet capture repositories, which are freely available on the Internet.
@@ -177,7 +177,7 @@
 * [Deception-as-Detection](https://github.com/0x4D31/deception-as-detection) ⭐ 291 | 🐛 0 | 📅 2017-10-28 - Deception based detection techniques mapped to the MITRE’s ATT\&CK framework.
 * [Malware Persistence](https://github.com/Karneades/malware-persistence) ⭐ 190 | 🐛 0 | 📅 2026-03-31 - Collection of various information focused on malware persistence: detection (techniques), response, pitfalls and the log collection (tools).
 * [Hunt-Detect-Prevent](https://github.com/MHaggis/hunt-detect-prevent) ⭐ 172 | 🐛 2 | 🌐 PowerShell | 📅 2018-12-10 - Lists of sources and utilities to hunt, detect and prevent evildoers.
-* [Expert Investigation Guide - Threat Hunting](https://github.com/Foundstone/ExpertInvestigationGuides/tree/master/ThreatHunting) ⭐ 51 | 🐛 0 | 📅 2021-03-18
+* [Expert Investigation Guide - Threat Hunting](https://github.com/Foundstone/ExpertInvestigationGuides/tree/master/ThreatHunting) ⚠️ Archived
 * [Huntpedia](docs/huntpedia.pdf) - Your Threat Hunting Knowledge Compendium
 * [Hunt Evil](docs/hunt-evil.pdf) - Your Practical Guide to Threat Hunting
 * [The Hunter's Handbook](docs/The-Hunters-Handbook.pdf) - Endgame's guide to adversary hunting
@@ -217,7 +217,7 @@
 
 * [OSSEM](https://github.com/hunters-forge/OSSEM) ⭐ 1,302 | 🐛 17 | 🌐 Python | 📅 2023-02-27 (Open Source Security Events Metadata) - A community-led project that focuses on the documentation and standardization of security event logs from diverse data sources and operating systems.
 * [Alerting and Detection Strategies Framework](https://github.com/palantir/alerting-detection-strategy-framework) ⭐ 938 | 🐛 3 | 📅 2026-10-02 - A framework for developing alerting and detection strategies.
-* [Open Cybersecurity Schema Framework (OCSF)](https://github.com/ocsf/ocsf-schema) ⭐ 922 | 🐛 173 | 📅 2026-11-20 -  A framework for creating schemas and it also delivers a cybersecurity event schema built with the framework ([schema browser](https://schema.ocsf.io/)).
+* [Open Cybersecurity Schema Framework (OCSF)](https://github.com/ocsf/ocsf-schema) ⭐ 923 | 🐛 176 | 📅 2026-11-20 -  A framework for creating schemas and it also delivers a cybersecurity event schema built with the framework ([schema browser](https://schema.ocsf.io/)).
 * [MITRE ATT\&CK](https://attack.mitre.org/wiki/Main_Page) - A curated knowledge base and model for cyber adversary behavior, reflecting the various phases of an adversary’s lifecycle and the platforms they are known to target.
 * [A Simple Hunting Maturity Model](http://detect-respond.blogspot.com.au/2015/10/a-simple-hunting-maturity-model.html) - The Hunting Maturity Model describes five levels of organizational hunting capability, ranging from HMM0 (the least capability) to HMM4 (the most).
 * [The Pyramic of Pain](http://detect-respond.blogspot.com.au/2013/03/the-pyramid-of-pain.html) - The relationship between the types of indicators you might use to detect an adversary's activities and how much pain it will cause them when you are able to deny those indicators to them.
@@ -265,7 +265,7 @@
 
 ### Osquery
 
-* [The osquery Extensions Skunkworks Project](https://github.com/trailofbits/presentations/tree/master/Osquery%20Extensions) ⭐ 1,922 | 🐛 5 | 🌐 Python | 📅 2026-12-01
+* [The osquery Extensions Skunkworks Project](https://github.com/trailofbits/presentations/tree/master/Osquery%20Extensions) ⭐ 1,923 | 🐛 6 | 🌐 Python | 📅 2026-12-02
 * [osquery Across the Enterprise](https://medium.com/@palantir/osquery-across-the-enterprise-3c3c9d13ec55)
 * [osquery for Security — Part 1](https://medium.com/@clong/osquery-for-security-b66fffdf2daf)
 * [osquery for Security — Part 2](https://medium.com/@clong/osquery-for-security-part-2-2e03de4d3721) - Advanced osquery functionality, File integrity monitoring, process auditing, and more.
@@ -334,11 +334,11 @@
 
 ### Related Awesome Lists
 
-* [Awesome Security](https://github.com/sbilly/awesome-security) ⭐ 15,194 | 🐛 440 | 📅 2026-01-11
-* [Awesome Malware Analysis](https://github.com/rshipp/awesome-malware-analysis) ⭐ 14,482 | 🐛 25 | 📅 2024-06-07
-* [Awesome Honeypots](https://github.com/paralax/awesome-honeypots) ⭐ 10,702 | 🐛 41 | 🌐 Python | 📅 2026-06-01
-* [Awesome Incident Response](https://github.com/meirwah/awesome-incident-response) ⭐ 9,625 | 🐛 125 | 📅 2026-11-26
-* [Awesome Forensics](https://github.com/cugu/awesome-forensics) ⭐ 5,272 | 🐛 18 | 📅 2026-11-24
+* [Awesome Security](https://github.com/sbilly/awesome-security) ⭐ 15,196 | 🐛 442 | 📅 2026-01-11
+* [Awesome Malware Analysis](https://github.com/rshipp/awesome-malware-analysis) ⭐ 14,489 | 🐛 25 | 📅 2024-06-07
+* [Awesome Honeypots](https://github.com/paralax/awesome-honeypots) ⭐ 10,707 | 🐛 41 | 🌐 Python | 📅 2026-06-01
+* [Awesome Incident Response](https://github.com/meirwah/awesome-incident-response) ⭐ 9,631 | 🐛 129 | 📅 2026-11-26
+* [Awesome Forensics](https://github.com/cugu/awesome-forensics) ⭐ 5,274 | 🐛 1 | 📅 2026-12-03
 * [Awesome YARA](https://github.com/InQuest/awesome-yara) ⭐ 4,329 | 🐛 6 | 📅 2026-06-15
 * [Awesome Cloud Security](https://github.com/4ndersonLin/awesome-cloud-security) ⭐ 2,530 | 🐛 30 | 📅 2026-03-17
 * [Awesome Kubernetes Threat Detection](https://github.com/jatrost/awesome-kubernetes-threat-detection) ⭐ 414 | 🐛 5 | 📅 2023-09-02
@@ -397,9 +397,9 @@
 
 ## Labs
 
-* [DetectionLab](https://github.com/clong/DetectionLab/) ⭐ 5,081 | 🐛 42 | 🌐 HTML | 📅 2024-07-06 - Vagrant & Packer scripts to build a lab environment complete with security tooling and logging best practices.
+* [DetectionLab](https://github.com/clong/DetectionLab/) ⭐ 5,083 | 🐛 42 | 🌐 HTML | 📅 2024-07-06 - Vagrant & Packer scripts to build a lab environment complete with security tooling and logging best practices.
 * [HELK](https://github.com/Cyb3rWard0g/HELK) ⭐ 3,936 | 🐛 60 | 🌐 Jupyter Notebook | 📅 2024-06-01 - A Hunting ELK (Elasticsearch, Logstash, Kibana) with advanced analytic capabilities.
-* [attack\_range](https://github.com/splunk/attack_range) ⭐ 2,592 | 🐛 24 | 🌐 Python | 📅 2026-12-01 - A tool that allows you to create vulnerable instrumented local or cloud environments to simulate attacks against and collect the data into Splunk.
+* [attack\_range](https://github.com/splunk/attack_range) ⭐ 2,593 | 🐛 26 | 🌐 Python | 📅 2026-12-02 - A tool that allows you to create vulnerable instrumented local or cloud environments to simulate attacks against and collect the data into Splunk.
 * [BlueTeam Lab](https://github.com/op7ic/BlueTeam.Lab) ⭐ 192 | 🐛 1 | 🌐 Jinja | 📅 2024-11-20 - A detection lab created with Terraform and Ansible in Azure.
 * [Splunk Boss of the SOC](https://bots.splunk.com/) - Hands-on workshops and challenges to practice threat hunting using the BOTS and other datasets.
 
@@ -410,12 +410,12 @@
 ## Threat Simulation Tools
 
 * [PowerSploit](https://github.com/PowerShellMafia/PowerSploit/) ⚠️ Archived - A PowerShell Post-Exploitation Framework.
-* [Atomic Red Team](https://github.com/redcanaryco/atomic-red-team) ⭐ 12,957 | 🐛 49 | 🌐 C | 📅 2026-11-30 - Small and highly portable detection tests mapped to the Mitre ATT\&CK Framework.
+* [Atomic Red Team](https://github.com/redcanaryco/atomic-red-team) ⭐ 12,959 | 🐛 47 | 🌐 C | 📅 2026-11-30 - Small and highly portable detection tests mapped to the Mitre ATT\&CK Framework.
 * [Empire](https://github.com/EmpireProject/Empire) ⚠️ Archived([website](http://www.powershellempire.com)) - A PowerShell and Python post-exploitation agent.
-* [MITRE CALDERA](https://github.com/mitre/caldera) ⭐ 7,597 | 🐛 59 | 🌐 Python | 📅 2026-12-01 - An automated adversary emulation system that performs post-compromise adversarial behavior within Windows Enterprise networks.
-* [Infection Monkey](https://github.com/guardicore/monkey) ⭐ 7,135 | 🐛 240 | 🌐 Python | 📅 2026-11-03 - An open source Breach and Attack Simulation (BAS) tool that assesses the resiliency of private and public cloud environments to post-breach attacks and lateral movement.
-* [APTSimulator](https://github.com/NextronSystems/APTSimulator) ⭐ 2,797 | 🐛 4 | 🌐 Batchfile | 📅 2025-09-23 - A Windows Batch script that uses a set of tools and output files to make a system look as if it was compromised.
-* [Splunk Attack Range](https://github.com/splunk/attack_range) ⭐ 2,592 | 🐛 24 | 🌐 Python | 📅 2026-12-01 - A tool that allows you to create vulnerable instrumented local or cloud environments to simulate attacks against and collect the data into Splunk.
+* [MITRE CALDERA](https://github.com/mitre/caldera) ⭐ 7,602 | 🐛 59 | 🌐 Python | 📅 2026-12-01 - An automated adversary emulation system that performs post-compromise adversarial behavior within Windows Enterprise networks.
+* [Infection Monkey](https://github.com/guardicore/monkey) ⭐ 7,138 | 🐛 240 | 🌐 Python | 📅 2026-11-03 - An open source Breach and Attack Simulation (BAS) tool that assesses the resiliency of private and public cloud environments to post-breach attacks and lateral movement.
+* [APTSimulator](https://github.com/NextronSystems/APTSimulator) ⭐ 2,798 | 🐛 4 | 🌐 Batchfile | 📅 2025-09-23 - A Windows Batch script that uses a set of tools and output files to make a system look as if it was compromised.
+* [Splunk Attack Range](https://github.com/splunk/attack_range) ⭐ 2,593 | 🐛 26 | 🌐 Python | 📅 2026-12-02 - A tool that allows you to create vulnerable instrumented local or cloud environments to simulate attacks against and collect the data into Splunk.
 * [Network Flight Simulator](https://github.com/alphasoc/flightsim) ⭐ 1,366 | 🐛 24 | 🌐 Go | 📅 2024-04-04 - flightsim is a lightweight utility used to generate malicious network traffic and help security teams to evaluate security controls and network visibility.
 * [RedHunt-OS](https://github.com/redhuntlabs/RedHunt-OS) ⭐ 1,324 | 🐛 7 | 📅 2025-01-22 - A Virtual Machine for Adversary Emulation and Threat Hunting. RedHunt aims to be a one stop shop for all your threat emulation and threat hunting needs by integrating attacker's arsenal as well as defender's toolkit to actively identify the threats in your environment.
 * [Metta](https://github.com/uber-common/metta) ⭐ 1,147 | 🐛 13 | 🌐 Python | 📅 2019-04-01 - A security preparedness tool to do adversarial simulation.
@@ -426,9 +426,9 @@
 
 ## Threat Simulation Resources
 
-* [Red Teaming/Adversary Simulation Toolkit](https://github.com/infosecn1nja/Red-Teaming-Toolkit) ⭐ 10,923 | 🐛 15 | 📅 2026-05-07 - A collection of open source and commercial tools that aid in red team operations.
-* [Awesome Red Teaming](https://github.com/yeyintminthuhtut/Awesome-Red-Teaming) ⭐ 8,169 | 🐛 18 | 📅 2023-12-28 - A list of awesome red teaming resources
-* [Red-Team Infrastructure Wiki](https://github.com/bluscreenofjeff/Red-Team-Infrastructure-Wiki) ⭐ 4,564 | 🐛 0 | 📅 2025-10-01 - Wiki to collect Red Team infrastructure hardening resources.
+* [Red Teaming/Adversary Simulation Toolkit](https://github.com/infosecn1nja/Red-Teaming-Toolkit) ⭐ 10,926 | 🐛 15 | 📅 2026-05-07 - A collection of open source and commercial tools that aid in red team operations.
+* [Awesome Red Teaming](https://github.com/yeyintminthuhtut/Awesome-Red-Teaming) ⭐ 8,171 | 🐛 18 | 📅 2023-12-28 - A list of awesome red teaming resources
+* [Red-Team Infrastructure Wiki](https://github.com/bluscreenofjeff/Red-Team-Infrastructure-Wiki) ⭐ 4,565 | 🐛 0 | 📅 2025-10-01 - Wiki to collect Red Team infrastructure hardening resources.
 * [adversary\_emulation\_library](https://github.com/center-for-threat-informed-defense/adversary_emulation_library) ⭐ 2,198 | 🐛 42 | 🌐 C | 📅 2025-05-28 - An open library of adversary emulation plans designed to empower organizations to test their defenses based on real-world TTPs.
 * [MITRE's Adversary Emulation Plans](https://attack.mitre.org/wiki/Adversary_Emulation_Plans)
 * [Payload Generation using SharpShooter](https://www.mdsec.co.uk/2018/03/payload-generation-using-sharpshooter/)
@@ -451,4 +451,4 @@ related or neighboring rights to this work.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
